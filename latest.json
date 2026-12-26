@@ -1,8 +1,8 @@
 {
-  "versionName": "0.5.3",
-  "versionCode": 29971037,
-  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.5.3/arctic-stream-v0.5.3.apk",
-  "sha256": "0d0f1d4da0297721e847937d024b9811cddca48900a3c9bd88f11d0fb6076f69",
-  "changelog": "Fix overlapping subtitle lines by stacking simultaneous cues cleanly.",
-  "publishedAt": "2026-12-26T05:18:07Z"
+  "versionName": "0.5.4",
+  "versionCode": 29971081,
+  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.5.4/arctic-stream-v0.5.4.apk",
+  "sha256": "110f76fbdad77de7fae5f2e29533ed75d0a9e9b5faf9e90339bb4522f9bd23ab",
+  "changelog": "Fix in-app updater when Allow App Installs is already enabled.",
+  "publishedAt": "2026-12-26T06:01:37Z"
 }

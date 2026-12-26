@@ -1,8 +1,8 @@
 {
-  "versionName": "0.5.1",
-  "versionCode": 29958832,
-  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.5.1/arctic-stream-v0.5.1.apk",
-  "sha256": "e064fdaea143e94c7213736b772c044fa55402d965a6530c26b2c28dde3e0ea2",
-  "changelog": "Smoother 4K playback on Android 11 TVs (async MediaCodec queueing), instant 10-second D-pad rewinds from a bounded 15s RAM back-buffer, and cleaner Subtitles menus with forced tracks hidden.",
-  "publishedAt": "2026-12-17T17:53:16Z"
+  "versionName": "0.5.3",
+  "versionCode": 29971037,
+  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.5.3/arctic-stream-v0.5.3.apk",
+  "sha256": "0d0f1d4da0297721e847937d024b9811cddca48900a3c9bd88f11d0fb6076f69",
+  "changelog": "Fix overlapping subtitle lines by stacking simultaneous cues cleanly.",
+  "publishedAt": "2026-12-26T05:18:07Z"
 }

@@ -1,8 +1,8 @@
 {
-  "versionName": "0.5.4",
-  "versionCode": 29971081,
-  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.5.4/arctic-stream-v0.5.4.apk",
-  "sha256": "110f76fbdad77de7fae5f2e29533ed75d0a9e9b5faf9e90339bb4522f9bd23ab",
-  "changelog": "Fix in-app updater when Allow App Installs is already enabled.",
-  "publishedAt": "2026-12-26T06:01:37Z"
+  "versionName": "0.5.5",
+  "versionCode": 29972122,
+  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.5.5/arctic-stream-v0.5.5.apk",
+  "sha256": "7a95bde3fbe4859168b81c77674d12188c0c51a0d5c774709455cedc5b7d29e5",
+  "changelog": "Fix in-app updater download staging and install flow, and speed up autoplay source lookup.",
+  "publishedAt": "2026-12-26T23:22:43Z"
 }

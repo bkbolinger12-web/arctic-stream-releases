@@ -1,8 +1,8 @@
 {
-  "versionName": "0.6.0",
-  "versionCode": 29972349,
-  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.6.0/arctic-stream-v0.6.0.apk",
-  "sha256": "09b537045a3ca7686875feea6e718dbe0ef7097a68b8a0a3919539a0db2ff9d3",
-  "changelog": "Settings overhaul:\n- New 10-foot left-rail category menu for faster remote navigation\n- Setup and filter clutter tucked neatly into the Advanced tab\n- Full-width SettingRow controls, outlined CTAs, and clearer focus states\n- Fixed lingering focus outline on the left sidebar",
-  "publishedAt": "2026-12-27T03:10:26Z"
+  "versionName": "0.7.0",
+  "versionCode": 29972492,
+  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.7.0/arctic-stream-v0.7.0.apk",
+  "sha256": "92f835442e06b4e8c0a33a5977e86fb2bee1da5d0713c2e9940e9e2c3832666a",
+  "changelog": "TV-series & source-list UI/UX polish:\n- Locked Play button target while browsing other seasons\n- Focus returns to the episode you left off on (and the button/card that opened the source list)\n- Season loading skeletons and retryable failure states\n- Hold OK on an episode card for quick actions (mark watched/unwatched, sources)\n- Retry failed add-ons in place from the source list\n- Larger, higher-contrast small text and removed leftover LAST // line on Home",
+  "publishedAt": "2026-12-27T05:34:20Z"
 }

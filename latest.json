@@ -1,8 +1,8 @@
 {
-  "versionName": "0.5.5",
-  "versionCode": 29972122,
-  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.5.5/arctic-stream-v0.5.5.apk",
-  "sha256": "7a95bde3fbe4859168b81c77674d12188c0c51a0d5c774709455cedc5b7d29e5",
-  "changelog": "Fix in-app updater download staging and install flow, and speed up autoplay source lookup.",
-  "publishedAt": "2026-12-26T23:22:43Z"
+  "versionName": "0.6.0",
+  "versionCode": 29972349,
+  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.6.0/arctic-stream-v0.6.0.apk",
+  "sha256": "09b537045a3ca7686875feea6e718dbe0ef7097a68b8a0a3919539a0db2ff9d3",
+  "changelog": "Settings overhaul:\n- New 10-foot left-rail category menu for faster remote navigation\n- Setup and filter clutter tucked neatly into the Advanced tab\n- Full-width SettingRow controls, outlined CTAs, and clearer focus states\n- Fixed lingering focus outline on the left sidebar",
+  "publishedAt": "2026-12-27T03:10:26Z"
 }

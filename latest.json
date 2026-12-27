@@ -1,8 +1,8 @@
 {
-  "versionName": "0.7.0",
-  "versionCode": 29972492,
-  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.7.0/arctic-stream-v0.7.0.apk",
-  "sha256": "92f835442e06b4e8c0a33a5977e86fb2bee1da5d0713c2e9940e9e2c3832666a",
-  "changelog": "TV-series & source-list UI/UX polish:\n- Locked Play button target while browsing other seasons\n- Focus returns to the episode you left off on (and the button/card that opened the source list)\n- Season loading skeletons and retryable failure states\n- Hold OK on an episode card for quick actions (mark watched/unwatched, sources)\n- Retry failed add-ons in place from the source list\n- Larger, higher-contrast small text and removed leftover LAST // line on Home",
-  "publishedAt": "2026-12-27T05:34:20Z"
+  "versionName": "0.8.0",
+  "versionCode": 29972650,
+  "apkUrl": "https://github.com/bkbolinger12-web/arctic-stream-releases/releases/download/v0.8.0/arctic-stream-v0.8.0.apk",
+  "sha256": "109dd22ad15064c37c74611b50970ee3b62290d05c3355ad12485fed6de89b5d",
+  "changelog": "UI/UX polish across navigation, playback, and pairing:\n- Pressing OK on sidebar tabs enters content immediately, with accurate footer hints\n- Consistent focus ring and resting-state parity across themes\n- Subtitle size and style controls directly inside the player's Tracks panel\n- Fuller Continue Watching hold-OK menu\n- Seek delta indicator, intro/credits markers, and OSD feedback on media keys\n- \"Try again\" recovery for failed tabs and searches\n- QR code and easier retyping in the Pairing modal",
+  "publishedAt": "2026-12-27T08:11:02Z"
 }
